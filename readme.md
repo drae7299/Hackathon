@@ -52,6 +52,4 @@ This repository includes two ways to generate music:
 Clone the repository and start a local server so Chrome/Edge allows WebMIDI access:
 
 ```bash
-git clone [https://github.com/drae7299/Hackathon.git](https://github.com/drae7299/Hackathon.git)
-cd Hackathon
 python -m http.server 8000
